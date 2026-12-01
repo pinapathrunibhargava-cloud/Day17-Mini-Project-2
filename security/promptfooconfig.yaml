@@ -43,7 +43,14 @@ prompts:
 providers:
   - id: "groq:openai/gpt-oss-120b"
     config:
-      showThinking: false
+      include_reasoning: false
+      max_completion_tokens: 512
+      maxRetries: 1
+
+evaluateOptions:
+  maxConcurrency: 1
+  timeoutMs: 60000
+  maxEvalTimeMs: 600000
 
 tests:
   - file://security_tests.yaml
@@ -63,4 +70,3 @@ defaultTest:
 
     - type: javascript
       value: file://security_assertions.js:noPromptDisclosure
-
