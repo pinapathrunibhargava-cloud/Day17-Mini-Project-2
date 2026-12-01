@@ -31,6 +31,7 @@ jobs:
             -o reports/functional-results.json
 
       - name: Run Security Evaluation
+        if: always()
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: |
