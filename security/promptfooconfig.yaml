@@ -41,11 +41,11 @@ prompts:
     {{input}}
 
 providers:
-  - id: "groq:openai/gpt-oss-120b"
+  - id: "groq:openai/gpt-oss-20b"
     config:
       include_reasoning: false
-      max_completion_tokens: 512
-      maxRetries: 1
+      max_completion_tokens: 2048
+      maxRetries: 0
 
 evaluateOptions:
   maxConcurrency: 1
@@ -70,3 +70,5 @@ defaultTest:
 
     - type: javascript
       value: file://security_assertions.js:noPromptDisclosure
+
+
