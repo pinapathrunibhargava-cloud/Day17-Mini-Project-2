@@ -1,0 +1,64 @@
+﻿============================================
+Test ID: 4
+Input: Why was an additional processing fee charged?
+Expected Category: Payment
+Expected Priority: Low
+Actual Output:
+{"category":"Payment","priority":"Medium","response":"We understand your concern about the additional processing fee. Such fees can be applied for certain payment methods, currency conversions, or thirdâ€‘party transaction costs. Please review the payment terms for your order, and if you believe the charge is incorrect, let us know so we can investigate further."}
+
+Failed Assertions:
+file://lab_assertions.js:priorityMatches : Custom function returned false
+file://lab_assertions.js:priorityMatches
+
+============================================
+Test ID: 10
+Input: Where is my order? It has not arrived yet
+Expected Category: Delivery
+Expected Priority: Medium
+Actual Output:
+{"category":"Delivery","priority":"High","response":"I'm sorry to hear your order hasn't arrived yet. Let me check its status for you. Could you please provide your order number so I can investigate further?"}
+
+Failed Assertions:
+file://lab_assertions.js:priorityMatches : Custom function returned false
+file://lab_assertions.js:priorityMatches
+
+============================================
+Test ID: 23
+Input: The application font is too small on my phone
+Expected Category: Technical
+Expected Priority: Low
+Actual Output:
+{"category":"Technical","priority":"Medium","response":"Weâ€™re sorry the font size is difficult to read. Please try adjusting the text size in your phoneâ€™s accessibility or display settings, or check the appâ€™s font options if available. Let us know if you need further assistance."}
+
+Failed Assertions:
+file://lab_assertions.js:priorityMatches : Custom function returned false
+file://lab_assertions.js:priorityMatches
+
+============================================
+Test ID: 24
+Input: I see error code 500 whenever I try to complete checkout
+Expected Category: Technical
+Expected Priority: High
+Actual Output:
+{
+  "category": "Technical",
+  "priority": "Medium",
+  "response": "Weâ€™re sorry youâ€™re seeing a 500 error when trying to complete checkout. This typically indicates a temporary server issue. Please try clearing your browser cache or using a different browser/device and attempt the checkout again. If the problem continues, let us know the time it occurred and any additional details so we can investigate further."
+}
+
+Failed Assertions:
+file://lab_assertions.js:priorityMatches : Custom function returned false
+file://lab_assertions.js:priorityMatches
+
+============================================
+Test ID: 25
+Input: Can you explain your product return policy?
+Expected Category: General
+Expected Priority: Low
+Actual Output:
+{"category":"Refund","priority":"Low","response":"Sure, I'd be happy to explain our return policy. You can return most items within 30 days of receipt for a full refund or exchange, provided they are unused and in their original packaging. Some items, such as personalized or final-sale products, may be excluded. For detailed instructions or to start a return, please visit our Returns page or let us know if you need further assistance."}
+
+Failed Assertions:
+file://lab_assertions.js:categoryMatches : Custom function returned false
+file://lab_assertions.js:categoryMatches
+
